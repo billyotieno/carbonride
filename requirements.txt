@@ -1,0 +1,13 @@
+# Google API dependencies (required for both Uber and Bolt scripts)
+google-api-python-client>=2.100.0
+google-auth-oauthlib>=1.2.0
+google-auth>=2.34.0
+
+# Bolt script dependencies
+beautifulsoup4>=4.12.0
+html5lib>=1.1
+pandas>=2.0.0
+python-dateutil>=2.8.0
+
+# Optional: for downloading invoice PDFs from URLs
+requests>=2.31.0
